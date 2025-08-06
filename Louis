@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>JaLou | Clip. Post. Get Paid.</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: #fff;
+    }
+    header {
+      padding: 80px 20px 40px;
+      text-align: center;
+      background: #000;
+    }
+    header h1 {
+      font-size: 2.5em;
+      margin: 0 0 10px;
+    }
+    header p {
+      font-size: 1.2em;
+      margin: 0 0 20px;
+      color: #ccc;
+    }
+    .cta {
+      background: #fff;
+      color: #000;
+      border: none;
+      padding: 15px 30px;
+      font-size: 1em;
+      cursor: pointer;
+      text-transform: uppercase;
+      font-weight: bold;
+    }
+    section {
+      padding: 50px 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+    h2 {
+      font-size: 1.8em;
+      margin-bottom: 20px;
+    }
+    .steps li {
+      margin-bottom: 15px;
+      font-size: 1.1em;
+    }
+    .faq h3 {
+      margin-top: 30px;
+      font-size: 1.2em;
+    }
+    .faq p {
+      margin: 5px 0 20px;
+      color: #bbb;
+    }
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 0.9em;
+      background: #000;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Clip. Post. Get Paid.</h1>
+  <p>Use JaLou videos. Go viral. Earn money from TikTok and YouTube.</p>
+  <button class="cta" onclick="alert('Coming Soon: Video Library')">Start Clipping</button>
+</header>
+
+<section>
+  <h2>How It Works</h2>
+  <ul class="steps">
+    <li>1. Pick a JaLou video</li>
+    <li>2. Clip it using any free editor</li>
+    <li>3. Post it on TikTok, YouTube Shorts, or Instagram Reels</li>
+    <li>4. Earn money from platform views</li>
+    <li>5. Help JaLou grow while you get paid</li>
+  </ul>
+</section>
+
+<section class="faq">
+  <h2>FAQ</h2>
+
+  <h3>Do I need to pay?</h3>
+  <p>No. It's completely free.</p>
+
+  <h3>How do I make money?</h3>
+  <p>Post clips on your social accounts. If your video goes viral, TikTok or YouTube pays you.</p>
+
+  <h3>Can I use the videos freely?</h3>
+  <p>Yes, you’re allowed to clip and post JaLou videos from this site.</p>
+</section>
+
+<footer>
+  JaLou is a creator-first platform. Built for the next wave of storytellers.
+</footer>
+
+</body>
+</html>
